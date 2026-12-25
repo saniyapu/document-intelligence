@@ -1,0 +1,23 @@
+{
+  "recorded_at_utc": "2026-12-21T21:20:41.585667+00:00",
+  "documents": [
+    {
+      "document_id": "nist_ai_rmf_1_0",
+      "title": "Artificial Intelligence Risk Management Framework 1.0",
+      "filename": "NIST.AI.100-1.pdf",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "page_count": 48,
+      "size_bytes": 1946127,
+      "sha256": "7576edb531d9848825814ee88e28b1795d3a84b435b4b797d3670eafdc4a89f1"
+    },
+    {
+      "document_id": "nist_genai_profile",
+      "title": "Generative Artificial Intelligence Profile",
+      "filename": "NIST.AI.600-1.pdf",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "page_count": 64,
+      "size_bytes": 1174643,
+      "sha256": "6e73620ab6b64e90ef2c04bf0e0d6246185a2f4b1b13cab0df494496cff89b6a"
+    }
+  ]
+}
