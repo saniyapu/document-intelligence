@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "validated_at_utc": "2026-12-22T20:30:42.406804+00:00",
+  "total_cases": 28,
+  "evidence_anchors_checked": 20,
+  "counts": {
+    "dev": {
+      "answerable": 10,
+      "unsupported": 4
+    },
+    "test": {
+      "answerable": 10,
+      "unsupported": 4
+    }
+  },
+  "input_sha256": {
+    "evaluation\\questions.json": "1b20f1a85fe5a4a61f61d6e6d3ee39c4b952933c00f83969d0e459a7ac09d592",
+    "data\\processed\\pages.jsonl": "83d79cbdcfbe14c3af5e4aa6a0cfc08350435d413c43352b25347952e238477a",
+    "data\\processed\\chunks.jsonl": "3d86382912ea6e11ea147ed21f71d47b23e8dcad00f7c1861f8c0bde83b0a621"
+  },
+  "limitations": [
+    "Anchor checks do not prove reference-answer completeness.",
+    "Unsupported labels require content review; they are not established automatically by this validator.",
+    "This is a small assistant-authored evaluation set."
+  ]
+}

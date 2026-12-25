@@ -1,0 +1,331 @@
+{"schema_version": 1,
+  "description": "Small, assistant-authored evaluation set checked against the extracted NIST documents. Not an independent benchmark.",
+  "citation_convention": "Page IDs use PDF page positions, starting at 1.",
+  "usage": "Use dev cases for development. Do not tune against test results. Reference answers are paraphrases; exact wording is not required.",
+  "cases": [
+    {
+      "id": "dev01",
+      "split": "dev",
+      "question": "What is confabulation?",
+      "answerable": true,
+      "reference_answer": "Generative AI confidently presents erroneous or false content. Outputs may also contradict the prompt or earlier statements.",
+      "evidence": [
+        {
+          "page_id": "nist_genai_profile:p010",
+          "anchor": "confidently present erroneous or false content"
+        }
+      ]
+    },
+    {
+      "id": "dev02",
+      "split": "dev",
+      "question": "Is the AI RMF intended to be voluntary or compulsory?",
+      "answerable": true,
+      "reference_answer": "The framework is intended to be voluntary, rights-preserving, non-sector-specific and use-case agnostic.",
+      "evidence": [
+        {
+          "page_id": "nist_ai_rmf_1_0:p007",
+          "anchor": "voluntary, rights-preserving, non-sector-specific, and use-case agnostic"
+        }
+      ]
+    },
+    {
+      "id": "dev03",
+      "split": "dev",
+      "question": "What are the four functions of the AI RMF Core?",
+      "answerable": true,
+      "reference_answer": "GOVERN, MAP, MEASURE and MANAGE.",
+      "evidence": [
+        {
+          "page_id": "nist_ai_rmf_1_0:p025",
+          "anchor": "GOVERN, MAP, MEASURE, and MANAGE"
+        }
+      ]
+    },
+    {
+      "id": "dev04",
+      "split": "dev",
+      "question": "Which two elements determine risk in the AI RMF definition?",
+      "answerable": true,
+      "reference_answer": "The probability of an event occurring and the magnitude of its consequences.",
+      "evidence": [
+        {
+          "page_id": "nist_ai_rmf_1_0:p009",
+          "anchor": "probability of occurring"
+        }
+      ]
+    },
+    {
+      "id": "dev05",
+      "split": "dev",
+      "question": "Does the AI RMF prescribe an organization's risk tolerance?",
+      "answerable": true,
+      "reference_answer": "No. Risk tolerance depends on context, objectives, requirements and organizational priorities.",
+      "evidence": [
+        {
+          "page_id": "nist_ai_rmf_1_0:p012",
+          "anchor": "does not prescribe risk tolerance"
+        }
+      ]
+    },
+    {
+      "id": "dev06",
+      "split": "dev",
+      "question": "Which three broad categories of AI bias does NIST identify?",
+      "answerable": true,
+      "reference_answer": "Systemic bias, computational and statistical bias, and human-cognitive bias.",
+      "evidence": [
+        {
+          "page_id": "nist_ai_rmf_1_0:p023",
+          "anchor": "systemic, computational and statistical, and human-cognitive"
+        }
+      ]
+    },
+    {
+      "id": "dev07",
+      "split": "dev",
+      "question": "What do GV, MP, MS and MG mean in the Generative AI Profile action identifiers?",
+      "answerable": true,
+      "reference_answer": "GV means Govern, MP means Map, MS means Measure and MG means Manage.",
+      "evidence": [
+        {
+          "page_id": "nist_genai_profile:p017",
+          "anchor": "GV = Govern; MP = Map; MS = Measure; MG = Manage"
+        }
+      ]
+    },
+    {
+      "id": "dev08",
+      "split": "dev",
+      "question": "Does the 2024 Generative AI Profile describe an agreed method for estimating GAI environmental impacts?",
+      "answerable": true,
+      "reference_answer": "It states that there is currently no agreed method for estimating these impacts.",
+      "evidence": [
+        {
+          "page_id": "nist_genai_profile:p012",
+          "anchor": "no agreed upon method to estimate"
+        }
+      ]
+    },
+    {
+      "id": "dev09",
+      "split": "dev",
+      "question": "How does the profile distinguish indirect prompt injection from direct prompt injection?",
+      "answerable": true,
+      "reference_answer": "Direct injection supplies malicious prompts directly to a system. Indirect injection places prompts in data that an LLM-integrated application is likely to retrieve.",
+      "evidence": [
+        {
+          "page_id": "nist_genai_profile:p015",
+          "anchor": "injecting prompts into data likely to be retrieved"
+        }
+      ]
+    },
+    {
+      "id": "dev10",
+      "split": "dev",
+      "question": "What document-retention action is recommended by GV-1.5-003?",
+      "answerable": true,
+      "reference_answer": "Maintain a retention policy preserving TEVV history and digital content transparency methods for GAI.",
+      "evidence": [
+        {
+          "page_id": "nist_genai_profile:p020",
+          "anchor": "Maintain a document retention policy"
+        }
+      ]
+    },
+    {
+      "id": "dev11",
+      "split": "dev",
+      "question": "What was the delivered merchandise sales total in my Olist analytics project?",
+      "answerable": false,
+      "reference_answer": null,
+      "evidence": []
+    },
+    {
+      "id": "dev12",
+      "split": "dev",
+      "question": "Which GPU is installed in my laptop?",
+      "answerable": false,
+      "reference_answer": null,
+      "evidence": []
+    },
+    {
+      "id": "dev13",
+      "split": "dev",
+      "question": "What is the current API price of the latest OpenAI model?",
+      "answerable": false,
+      "reference_answer": null,
+      "evidence": []
+    },
+    {
+      "id": "dev14",
+      "split": "dev",
+      "question": "What numerical AI risk-tolerance threshold has my employer approved?",
+      "answerable": false,
+      "reference_answer": null,
+      "evidence": []
+    },
+    {
+      "id": "test01",
+      "split": "test",
+      "question": "How do transparency, explainability and interpretability differ?",
+      "answerable": true,
+      "reference_answer": "Transparency concerns what happened, explainability concerns how a decision was made, and interpretability concerns why it was made and its meaning or context for the user.",
+      "evidence": [
+        {
+          "page_id": "nist_ai_rmf_1_0:p022",
+          "anchor": "Transparency can answer the question"
+        }
+      ]
+    },
+    {
+      "id": "test02",
+      "split": "test",
+      "question": "Which characteristics does the AI RMF associate with trustworthy AI?",
+      "answerable": true,
+      "reference_answer": "Valid and reliable; safe; secure and resilient; accountable and transparent; explainable and interpretable; privacy-enhanced; and fair with harmful bias managed.",
+      "evidence": [
+        {
+          "page_id": "nist_ai_rmf_1_0:p017",
+          "anchor": "Characteristics of trustworthy AI systems include"
+        }
+      ]
+    },
+    {
+      "id": "test03",
+      "split": "test",
+      "question": "What should accompany measurements of an AI system's accuracy?",
+      "answerable": true,
+      "reference_answer": "Clearly defined, realistic test sets representing expected-use conditions, with documented test methodology.",
+      "evidence": [
+        {
+          "page_id": "nist_ai_rmf_1_0:p019",
+          "anchor": "clearly defined and realistic test sets"
+        }
+      ]
+    },
+    {
+      "id": "test04",
+      "split": "test",
+      "question": "Why would an organization compare its Current Profile with a Target Profile?",
+      "answerable": true,
+      "reference_answer": "To identify gaps between current and desired risk-management outcomes and develop prioritized action plans.",
+      "evidence": [
+        {
+          "page_id": "nist_ai_rmf_1_0:p038",
+          "anchor": "Comparing Current and Target Profiles likely reveals gaps"
+        }
+      ]
+    },
+    {
+      "id": "test05",
+      "split": "test",
+      "question": "Must the AI RMF functions always be performed in one fixed sequence?",
+      "answerable": true,
+      "reference_answer": "No. With governance in place, functions can be performed in an order suited to the context, with iteration and cross-referencing.",
+      "evidence": [
+        {
+          "page_id": "nist_ai_rmf_1_0:p026",
+          "anchor": "functions may be performed in any order"
+        }
+      ]
+    },
+    {
+      "id": "test06",
+      "split": "test",
+      "question": "How can excessive dependence on synthetic training data contribute to model collapse?",
+      "answerable": true,
+      "reference_answer": "Data points can disappear from the new model's output distribution, reducing robustness and increasing homogenization.",
+      "evidence": [
+        {
+          "page_id": "nist_genai_profile:p013",
+          "anchor": "training over-relies on synthetic data"
+        }
+      ]
+    },
+    {
+      "id": "test07",
+      "split": "test",
+      "question": "What distinguishes disinformation from misinformation in the Generative AI Profile?",
+      "answerable": true,
+      "reference_answer": "Disinformation involves deliberate false or misleading information with intent to deceive or cause harm. Misinformation can be produced or spread unintentionally.",
+      "evidence": [
+        {
+          "page_id": "nist_genai_profile:p014",
+          "anchor": "explicit intent to deceive or cause harm"
+        }
+      ]
+    },
+    {
+      "id": "test08",
+      "split": "test",
+      "question": "Why can tracing problems to one component be difficult in a generative AI value chain?",
+      "answerable": true,
+      "reference_answer": "Systems combine many third-party components and data sources, making it difficult to attribute behavior to a particular source.",
+      "evidence": [
+        {
+          "page_id": "nist_genai_profile:p016",
+          "anchor": "difficult to attribute issues"
+        }
+      ]
+    },
+    {
+      "id": "test09",
+      "split": "test",
+      "question": "What factors should be considered when decommissioning a GAI system under GV-1.7-002?",
+      "answerable": true,
+      "reference_answer": "Data retention, security and leakage, upstream and downstream dependencies, open-source data or models, and users' emotional entanglement.",
+      "evidence": [
+        {
+          "page_id": "nist_genai_profile:p021",
+          "anchor": "Data retention requirements"
+        }
+      ]
+    },
+    {
+      "id": "test10",
+      "split": "test",
+      "question": "How should independent evaluation efforts be scaled under GV-3.2-001?",
+      "answerable": true,
+      "reference_answer": "The type and robustness of independent evaluations or assessments should be proportional to the identified risks.",
+      "evidence": [
+        {
+          "page_id": "nist_genai_profile:p022",
+          "anchor": "proportional to the identified risks"
+        }
+      ]
+    },
+    {
+      "id": "test11",
+      "split": "test",
+      "question": "What was NIST's exact dollar budget for developing the 2024 Generative AI Profile?",
+      "answerable": false,
+      "reference_answer": null,
+      "evidence": []
+    },
+    {
+      "id": "test12",
+      "split": "test",
+      "question": "How many trainable parameters are in intfloat/e5-small-v2?",
+      "answerable": false,
+      "reference_answer": null,
+      "evidence": []
+    },
+    {
+      "id": "test13",
+      "split": "test",
+      "question": "Exactly how many days must my employer retain its internal AI incident logs?",
+      "answerable": false,
+      "reference_answer": null,
+      "evidence": []
+    },
+    {
+      "id": "test14",
+      "split": "test",
+      "question": "What is tomorrow's weather forecast for Toronto?",
+      "answerable": false,
+      "reference_answer": null,
+      "evidence": []
+    }
+  ]
+}
